@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "fuck-it-mcp": {
+            "command": "bun",
+            "args": [
+                "run",
+                "~/projects/tools-plugin-dev/fuck_it_mcp/index.js"
+            ]
+        }
+    }
+}
